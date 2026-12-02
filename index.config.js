@@ -267,6 +267,51 @@ module.exports = {
       "filterable": 0
     },
     {
+      "key": "nodejs_hetun",
+      "name": "🐡豚豚 - 4K",
+      "type": 3,
+      "api": "/spider/hetun/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "nodejs_tiantang",
+      "name": "☁️堂堂 - 4K",
+      "type": 3,
+      "api": "/spider/tiantang/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "nodejs_piandi",
+      "name": "🎬帝帝 - 4K",
+      "type": 3,
+      "api": "/spider/piandi/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_mino",
+      "name": "✨MiNO - 4K",
+      "type": 3,
+      "api": "/spider/mino/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_fourkmp",
+      "name": "▶️MM - 4K",
+      "type": 3,
+      "api": "/spider/fourkmp/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "nodejs_guazi",
       "name": "🌰瓜子 - 2K",
       "type": 3,
