@@ -23,13 +23,22 @@ module.exports = {
       "filterable": 0
     },
     {
+      "key": "nodejs_update_date",
+      "name": "✅ 更新 2026/12/04",
+      "type": 3,
+      "api": "/spider/update_date/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "nodejs_wanou_pan",
       "name": "🧸玩偶·4K",
       "type": 3,
       "api": "/spider/wanou_pan/3",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0
+      "filterable": 1
     },
     {
       "key": "nodejs_muou_share",
@@ -38,7 +47,7 @@ module.exports = {
       "api": "/spider/muou_share/3",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0
+      "filterable": 1
     },
     {
       "key": "nodejs_xiaosa_4k",
@@ -56,7 +65,7 @@ module.exports = {
       "api": "/spider/duoduo_pan/3",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0
+      "filterable": 1
     },
     {
       "key": "nodejs_shandian_tv",
@@ -65,7 +74,7 @@ module.exports = {
       "api": "/spider/shandian_tv/3",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 0
+      "filterable": 1
     },
     {
       "key": "nodejs_pomo_pan",
@@ -74,7 +83,7 @@ module.exports = {
       "api": "/spider/pomo_pan/3",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0
+      "filterable": 1
     },
     {
       "key": "nodejs_huajuan_pan",
@@ -83,7 +92,7 @@ module.exports = {
       "api": "/spider/huajuan_pan/3",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0
+      "filterable": 1
     },
     {
       "key": "nodejs_pianku_pan",
@@ -92,7 +101,7 @@ module.exports = {
       "api": "/spider/pianku_pan/3",
       "searchable": 0,
       "quickSearch": 0,
-      "filterable": 0
+      "filterable": 1
     },
     {
       "key": "nodejs_hongguo_local_smooth",
@@ -110,7 +119,7 @@ module.exports = {
       "api": "/spider/xingya_short/3",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0
+      "filterable": 1
     },
     {
       "key": "nodejs_huangguo_ai_local",
@@ -129,7 +138,7 @@ module.exports = {
       "api": "/spider/duanju_daquan/3",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0
+      "filterable": 1
     },
     {
       "key": "nodejs_hema_duanju",
@@ -174,7 +183,7 @@ module.exports = {
       "api": "/spider/ximalaya/3",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0
+      "filterable": 1
     },
     {
       "key": "nodejs_yueting",
@@ -201,7 +210,7 @@ module.exports = {
       "api": "/spider/yidong_4k/3",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0
+      "filterable": 1
     },
     {
       "key": "nodejs_juxiafan_4k",
@@ -210,7 +219,7 @@ module.exports = {
       "api": "/spider/juxiafan_4k/3",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0
+      "filterable": 1
     },
     {
       "key": "nodejs_tencent_video",
@@ -219,7 +228,7 @@ module.exports = {
       "api": "/spider/tencent_video/3",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 0
+      "filterable": 1
     },
     {
       "key": "nodejs_gulu_4k",
@@ -264,7 +273,7 @@ module.exports = {
       "api": "/spider/fengye4k_rebuild/3",
       "searchable": 0,
       "quickSearch": 0,
-      "filterable": 0
+      "filterable": 1
     },
     {
       "key": "nodejs_hetun",
@@ -273,7 +282,7 @@ module.exports = {
       "api": "/spider/hetun/3",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0
+      "filterable": 1
     },
     {
       "key": "nodejs_tiantang",
@@ -282,13 +291,22 @@ module.exports = {
       "api": "/spider/tiantang/3",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0
+      "filterable": 1
     },
     {
       "key": "nodejs_piandi",
       "name": "🎬帝帝 - 4K",
       "type": 3,
       "api": "/spider/piandi/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_xueli",
+      "name": "🍐梨梨 - 4K",
+      "type": 3,
+      "api": "/spider/xueli/3",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -312,22 +330,13 @@ module.exports = {
       "filterable": 1
     },
     {
-      "key": "nodejs_guazi",
-      "name": "🌰瓜子 - 2K",
-      "type": 3,
-      "api": "/spider/guazi/3",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "nodejs_youtube_video",
       "name": "▶️YouTube",
       "type": 3,
       "api": "/spider/youtube_video/3",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 0
+      "filterable": 1
     },
     {
       "key": "nodejs_tvfans",
@@ -336,7 +345,7 @@ module.exports = {
       "api": "/spider/tvfans/3",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0
+      "filterable": 1
     },
     {
       "key": "nodejs_netflix_cat",
@@ -372,7 +381,7 @@ module.exports = {
       "api": "/spider/duse91/3",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0
+      "filterable": 1
     },
     {
       "key": "nodejs_fenzhu",
@@ -390,7 +399,7 @@ module.exports = {
       "api": "/spider/kankanya_node/3",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0
+      "filterable": 1
     },
     {
       "key": "nodejs_wencaiyingshi",
@@ -408,7 +417,7 @@ module.exports = {
       "api": "/spider/jianpian/3",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 0
+      "filterable": 1
     },
     {
       "key": "nodejs_rebo_fast",
@@ -453,7 +462,7 @@ module.exports = {
       "api": "/spider/chabeihu/3",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 0
+      "filterable": 1
     },
     {
       "key": "nodejs_zhenpin_video",
@@ -462,7 +471,7 @@ module.exports = {
       "api": "/spider/zhenpin_video/3",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 0
+      "filterable": 1
     },
     {
       "key": "nodejs_jisu_zhuiju",
@@ -471,7 +480,7 @@ module.exports = {
       "api": "/spider/jisu_zhuiju/3",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0
+      "filterable": 1
     },
     {
       "key": "nodejs_kanju_ai",
@@ -480,7 +489,7 @@ module.exports = {
       "api": "/spider/kanju_ai/3",
       "searchable": 1,
       "quickSearch": 1,
-      "filterable": 0
+      "filterable": 1
     },
     {
       "key": "nodejs_hudie_yingyuan",
@@ -489,7 +498,7 @@ module.exports = {
       "api": "/spider/hudie_yingyuan/3",
       "searchable": 0,
       "quickSearch": 0,
-      "filterable": 0,
+      "filterable": 1,
       "adult": true
     },
     {
@@ -508,7 +517,7 @@ module.exports = {
       "api": "/spider/dongman_bashi_mixed/3",
       "searchable": 1,
       "quickSearch": 0,
-      "filterable": 0
+      "filterable": 1
     },
     {
       "key": "nodejs_cg51",
