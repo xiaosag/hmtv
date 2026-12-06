@@ -24,7 +24,7 @@ module.exports = {
     },
     {
       "key": "nodejs_update_date",
-      "name": "✅ 更新 2026/12/04",
+      "name": "✅ 更新 2026/12/06",
       "type": 3,
       "api": "/spider/update_date/3",
       "searchable": 1,
@@ -325,6 +325,15 @@ module.exports = {
       "name": "▶️MM - 4K",
       "type": 3,
       "api": "/spider/fourkmp/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_guazi",
+      "name": "🌻瓜子 - 2K",
+      "type": 3,
+      "api": "/spider/guazi/3",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
