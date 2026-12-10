@@ -24,7 +24,7 @@ module.exports = {
     },
     {
       "key": "nodejs_update_date",
-      "name": "✅ 更新 2026/12/06",
+      "name": "✅ 更新 2026/12/10",
       "type": 3,
       "api": "/spider/update_date/3",
       "searchable": 1,
@@ -45,15 +45,6 @@ module.exports = {
       "name": "🎭木偶·4K",
       "type": 3,
       "api": "/spider/muou_share/3",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "nodejs_xiaosa_4k",
-      "name": "🐼潇洒·4K",
-      "type": 3,
-      "api": "/spider/xiaosa_4k/3",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -222,28 +213,10 @@ module.exports = {
       "filterable": 1
     },
     {
-      "key": "nodejs_tencent_video",
-      "name": "🐧腾讯- 4K",
-      "type": 3,
-      "api": "/spider/tencent_video/3",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1
-    },
-    {
       "key": "nodejs_gulu_4k",
       "name": "💧咕噜 - 4K",
       "type": 3,
       "api": "/spider/gulu_4k/3",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "nodejs_yingtan_4k_node",
-      "name": "👀探探 - 4K",
-      "type": 3,
-      "api": "/spider/yingtan_4k_node/3",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -258,37 +231,10 @@ module.exports = {
       "filterable": 1
     },
     {
-      "key": "nodejs_hqvod4k",
-      "name": "📺点播 - 4K",
-      "type": 3,
-      "api": "/spider/hqvod4k/3",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "nodejs_fengye4k_rebuild",
-      "name": "🍁枫叶- 4K",
-      "type": 3,
-      "api": "/spider/fengye4k_rebuild/3",
-      "searchable": 0,
-      "quickSearch": 0,
-      "filterable": 1
-    },
-    {
       "key": "nodejs_hetun",
       "name": "🐡豚豚 - 4K",
       "type": 3,
       "api": "/spider/hetun/3",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
-      "key": "nodejs_tiantang",
-      "name": "☁️堂堂 - 4K",
-      "type": 3,
-      "api": "/spider/tiantang/3",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -379,6 +325,24 @@ module.exports = {
       "name": "🚀师兄 - 极速",
       "type": 3,
       "api": "/spider/dshixiong_tv/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_fengye4k_rebuild",
+      "name": "🍁枫叶- 极速",
+      "type": 3,
+      "api": "/spider/fengye4k_rebuild/3",
+      "searchable": 0,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_hqvod4k",
+      "name": "📺点播 - 极速",
+      "type": 3,
+      "api": "/spider/hqvod4k/3",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
