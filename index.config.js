@@ -249,6 +249,15 @@ module.exports = {
       "filterable": 1
     },
     {
+      "key": "nodejs_luoxue_4k",
+      "name": "❄️雪雪 - 4K",
+      "type": 3,
+      "api": "/spider/luoxue_4k/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
       "key": "nodejs_xueli",
       "name": "🍐梨梨 - 4K",
       "type": 3,
@@ -444,6 +453,15 @@ module.exports = {
       "api": "/spider/zhenpin_video/3",
       "searchable": 1,
       "quickSearch": 0,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_101movies",
+      "name": "🎬101 电影 - 极速",
+      "type": 3,
+      "api": "/spider/101movies/3",
+      "searchable": 1,
+      "quickSearch": 1,
       "filterable": 1
     },
     {
