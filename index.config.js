@@ -24,7 +24,7 @@ module.exports = {
     },
     {
       "key": "nodejs_update_date",
-      "name": "✅ 更新 2026/12/10",
+      "name": "✅ 更新 2026/12/18",
       "type": 3,
       "api": "/spider/update_date/3",
       "searchable": 1,
@@ -77,6 +77,15 @@ module.exports = {
       "filterable": 1
     },
     {
+      "key": "nodejs_4kzn",
+      "name": "🧭指南 - 4K",
+      "type": 3,
+      "api": "/spider/4kzn/3",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 1
+    },
+    {
       "key": "nodejs_huajuan_pan",
       "name": "🥐花卷·4K",
       "type": 3,
@@ -84,6 +93,15 @@ module.exports = {
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
+    },
+    {
+      "key": "nodejs_rrdyw",
+      "name": "👥人人 - 4K",
+      "type": 3,
+      "api": "/spider/rrdyw/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
     },
     {
       "key": "nodejs_pianku_pan",
@@ -139,15 +157,6 @@ module.exports = {
       "searchable": 1,
       "quickSearch": 0,
       "filterable": 0
-    },
-    {
-      "key": "nodejs_hongdou_duanju",
-      "name": "🫘红豆 - 短剧",
-      "type": 3,
-      "api": "/spider/hongdou_duanju/3",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
     },
     {
       "key": "nodejs_asmrzm_node",
@@ -463,6 +472,15 @@ module.exports = {
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
+    },
+    {
+      "key": "nodejs_mengtaiqi",
+      "name": "✨奇奇 - 极速",
+      "type": 3,
+      "api": "/spider/mengtaiqi/3",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0
     },
     {
       "key": "nodejs_jisu_zhuiju",
