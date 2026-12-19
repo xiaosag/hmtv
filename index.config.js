@@ -24,7 +24,7 @@ module.exports = {
     },
     {
       "key": "nodejs_update_date",
-      "name": "✅ 更新 2026/12/18",
+      "name": "✅ 更新 2026/12/19",
       "type": 3,
       "api": "/spider/update_date/3",
       "searchable": 1,
@@ -78,7 +78,7 @@ module.exports = {
     },
     {
       "key": "nodejs_4kzn",
-      "name": "🧭指南 - 4K",
+      "name": "🧭指南.4K",
       "type": 3,
       "api": "/spider/4kzn/3",
       "searchable": 1,
@@ -96,7 +96,7 @@ module.exports = {
     },
     {
       "key": "nodejs_rrdyw",
-      "name": "👥人人 - 4K",
+      "name": "👥人人.4K",
       "type": 3,
       "api": "/spider/rrdyw/3",
       "searchable": 1,
@@ -111,6 +111,15 @@ module.exports = {
       "searchable": 0,
       "quickSearch": 0,
       "filterable": 1
+    },
+    {
+      "key": "nodejs_pomo4k",
+      "name": "🍅Pomo.4K",
+      "type": 3,
+      "api": "/spider/pomo4k/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
     },
     {
       "key": "nodejs_hongguo_local_smooth",
@@ -213,15 +222,6 @@ module.exports = {
       "filterable": 1
     },
     {
-      "key": "nodejs_juxiafan_4k",
-      "name": "🍚剧饭 - 4K",
-      "type": 3,
-      "api": "/spider/juxiafan_4k/3",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1
-    },
-    {
       "key": "nodejs_gulu_4k",
       "name": "💧咕噜 - 4K",
       "type": 3,
@@ -289,6 +289,60 @@ module.exports = {
       "name": "▶️MM - 4K",
       "type": 3,
       "api": "/spider/fourkmp/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_banyue4k",
+      "name": "🌙月月 - 4K",
+      "type": 3,
+      "api": "/spider/banyue4k/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_huayi4k",
+      "name": "🌺华华 - 4K",
+      "type": 3,
+      "api": "/spider/huayi4k/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_miaokan4k",
+      "name": "⏱️秒秒 - 4K",
+      "type": 3,
+      "api": "/spider/miaokan4k/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_emby4k",
+      "name": "📺Emby - 4K",
+      "type": 3,
+      "api": "/spider/emby4k/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "nodejs_yezi4k",
+      "name": "🥥椰椰 - 4K",
+      "type": 3,
+      "api": "/spider/yezi4k/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_bubu4k",
+      "name": "🧸布布 - 4K",
+      "type": 3,
+      "api": "/spider/bubu4k/3",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
@@ -402,15 +456,6 @@ module.exports = {
       "filterable": 1
     },
     {
-      "key": "nodejs_jianpian",
-      "name": "📽荐片- 极速",
-      "type": 3,
-      "api": "/spider/jianpian/3",
-      "searchable": 1,
-      "quickSearch": 0,
-      "filterable": 1
-    },
-    {
       "key": "nodejs_rebo_fast",
       "name": "🔥热播 - 极速",
       "type": 3,
@@ -466,7 +511,7 @@ module.exports = {
     },
     {
       "key": "nodejs_101movies",
-      "name": "🎬101 电影 - 极速",
+      "name": "🎬101 - 极速",
       "type": 3,
       "api": "/spider/101movies/3",
       "searchable": 1,
@@ -520,6 +565,15 @@ module.exports = {
       "filterable": 0
     },
     {
+      "key": "nodejs_sikv4k",
+      "name": "👁️视视 - 极速",
+      "type": 3,
+      "api": "/spider/sikv4k/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
       "key": "nodejs_dongman_bashi_mixed",
       "name": "🚌巴士-动漫",
       "type": 3,
@@ -533,6 +587,16 @@ module.exports = {
       "name": "🍉51吃瓜-瑟瑟",
       "type": 3,
       "api": "/spider/cg51/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "adult": true
+    },
+    {
+      "key": "nodejs_getav",
+      "name": "GetAV-瑟瑟（开梯子快，不开慢）",
+      "type": 3,
+      "api": "/spider/getav/3",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1,
