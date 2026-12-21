@@ -24,7 +24,7 @@ module.exports = {
     },
     {
       "key": "nodejs_update_date",
-      "name": "✅ 更新 2026/12/19",
+      "name": "✅ 更新 2026/12/21",
       "type": 3,
       "api": "/spider/update_date/3",
       "searchable": 1,
@@ -123,7 +123,7 @@ module.exports = {
     },
     {
       "key": "nodejs_hongguo_local_smooth",
-      "name": "🍎红果 - 短剧",
+      "name": "🍎红果-短剧",
       "type": 3,
       "api": "/spider/hongguo_local_smooth/3",
       "searchable": 1,
@@ -132,7 +132,7 @@ module.exports = {
     },
     {
       "key": "nodejs_xingya_short",
-      "name": "🌱星芽 - 短剧",
+      "name": "🌱星芽-短剧",
       "type": 3,
       "api": "/spider/xingya_short/3",
       "searchable": 1,
@@ -141,7 +141,7 @@ module.exports = {
     },
     {
       "key": "nodejs_huangguo_ai_local",
-      "name": "🍊黄果 - 短剧",
+      "name": "🍊黄果-短剧",
       "type": 3,
       "api": "/spider/huangguo_ai_local/3",
       "searchable": 1,
@@ -151,7 +151,7 @@ module.exports = {
     },
     {
       "key": "nodejs_duanju_daquan",
-      "name": "🎬大全 - 短剧",
+      "name": "🎬大全-短剧",
       "type": 3,
       "api": "/spider/duanju_daquan/3",
       "searchable": 1,
@@ -160,7 +160,7 @@ module.exports = {
     },
     {
       "key": "nodejs_hema_duanju",
-      "name": "🦛河马 - 短剧",
+      "name": "🦛河马-短剧",
       "type": 3,
       "api": "/spider/hema_duanju/3",
       "searchable": 1,
@@ -169,7 +169,7 @@ module.exports = {
     },
     {
       "key": "nodejs_asmrzm_node",
-      "name": "🎧ASMR - 助眠",
+      "name": "🎧ASMR-助眠",
       "type": 3,
       "api": "/spider/asmrzm_node/3",
       "searchable": 1,
@@ -178,7 +178,7 @@ module.exports = {
     },
     {
       "key": "nodejs_xingmeng_asmr",
-      "name": "✨星梦 ASMR-S",
+      "name": "✨星梦-助眠",
       "type": 3,
       "api": "/spider/xingmeng_asmr/3",
       "searchable": 1,
@@ -187,7 +187,7 @@ module.exports = {
     },
     {
       "key": "nodejs_ximalaya",
-      "name": "🏔喜马拉雅-听书",
+      "name": "🏔拉雅-听书",
       "type": 3,
       "api": "/spider/ximalaya/3",
       "searchable": 1,
@@ -196,11 +196,20 @@ module.exports = {
     },
     {
       "key": "nodejs_yueting",
-      "name": "🎧悦听 - 听书",
+      "name": "🎧悦听-听书",
       "type": 3,
       "api": "/spider/yueting/3",
       "searchable": 1,
       "quickSearch": 0,
+      "filterable": 0
+    },
+    {
+      "key": "nodejs_music_fenghe",
+      "name": "🎶聚合・音乐",
+      "type": 3,
+      "api": "/spider/music_fenghe/3",
+      "searchable": 1,
+      "quickSearch": 1,
       "filterable": 0
     },
     {
@@ -343,6 +352,15 @@ module.exports = {
       "name": "🧸布布 - 4K",
       "type": 3,
       "api": "/spider/bubu4k/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
+    },
+    {
+      "key": "nodejs_yuchu",
+      "name": "🌿予予 - 4K",
+      "type": 3,
+      "api": "/spider/yuchu/3",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
