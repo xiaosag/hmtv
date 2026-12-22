@@ -24,7 +24,7 @@ module.exports = {
     },
     {
       "key": "nodejs_update_date",
-      "name": "✅ 更新 2026/12/21",
+      "name": "✅ 更新 2026/12/22",
       "type": 3,
       "api": "/spider/update_date/3",
       "searchable": 1,
