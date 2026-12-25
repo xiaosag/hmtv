@@ -24,7 +24,7 @@ module.exports = {
     },
     {
       "key": "nodejs_update_date",
-      "name": "✅ 更新 2026/12/22",
+      "name": "✅ 更新 2026/12/25",
       "type": 3,
       "api": "/spider/update_date/3",
       "searchable": 1,
@@ -619,6 +619,15 @@ module.exports = {
       "quickSearch": 1,
       "filterable": 1,
       "adult": true
+    },
+    {
+      "key": "nodejs_pornhub",
+      "name": "Pornhub",
+      "type": 3,
+      "api": "/spider/pornhub/3",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1
     }
   ],
 };
